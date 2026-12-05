@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Diwakaran Agrawal</h1>
-<h3 align="center">Currently exploring the world of Web Development</h3>
+<h3 align="center">Currently exploring the world of Generative AI</h3>
 <img align="right" alt = "Coding" width="400" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=diwakaran1999&label=Profile%20views&color=0e75b6&style=flat" alt="diwakaran1999" /> </p>
 
 <!-- 🔭 I’m currently working on [Realtime Messaging Application](https://github.com/diwakaran1999/RealTime-Messaging-App) -->
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently learning **Python**
 
 - 📫 How to reach me **diwakaranagr1999@gmail.com**
 
